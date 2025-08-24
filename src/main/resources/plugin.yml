@@ -1,0 +1,8 @@
+name: BotsPlugin
+version: 1.0
+main: com.gnoy.botsp.BotsPlugin
+api-version: 1.16
+commands:
+  botsp:
+    description: Управление ботами
+    usage: /botsp <кол-во> | /botsp rem <кол-во>
